@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Semantic tokens from xtech_design_system.md. Light values on :root, dark overrides on .dark */
+:root {
+  --primary: #004257;
+  --on-primary: #ffffff;
+  --primary-container: #0e5a75;
+  --on-primary-container: #ffffff;
+  --secondary: #904d00;
+  --on-secondary: #ffffff;
+  --secondary-container: #ffede3;
+  --on-secondary-container: #4d2600;
+  --background: #f8f9ff;
+  --surface: #f8f9ff;
+  --surface-lowest: #ffffff;
+  --surface-low: #eff4ff;
+  --surface-container: #e5eeff;
+  --surface-high: #dce9ff;
+  --surface-highest: #d3e4fe;
+  --on-surface: #0b1c30;
+  --on-surface-variant: #40484d;
+  --outline: #70787d;
+  --outline-variant: #c0c8cd;
+  --inverse-surface: #213145;
+  --inverse-on-surface: #eaf1ff;
+  --inverse-primary: #91cfee;
+  --success: #15803d;
+  color-scheme: light;
+}
+
+.dark {
+  --primary: #91cfee;
+  --on-primary: #003547;
+  --primary-container: #0e5a75;
+  --on-primary-container: #ffffff;
+  --secondary: #ffb77d;
+  --on-secondary: #4d2600;
+  --secondary-container: #d97707;
+  --on-secondary-container: #3c1c00;
+  --background: #031427;
+  --surface: #031427;
+  --surface-lowest: #000f21;
+  --surface-low: #0b1c30;
+  --surface-container: #102034;
+  --surface-high: #1b2b3f;
+  --surface-highest: #26364a;
+  --on-surface: #d3e4fe;
+  --on-surface-variant: #c0c8cd;
+  --outline: #8a9297;
+  --outline-variant: #40484d;
+  --inverse-surface: #000f21;
+  --inverse-on-surface: #d3e4fe;
+  --inverse-primary: #216581;
+  --success: #4ade80;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-white: #ffffff;
+  --color-black: #000000;
+  --color-transparent: transparent;
+  --color-accent: #d97706;
+  --color-warning: #b45309;
+  --color-success: var(--success);
+  --color-primary: var(--primary);
+  --color-on-primary: var(--on-primary);
+  --color-primary-container: var(--primary-container);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-secondary: var(--secondary);
+  --color-on-secondary: var(--on-secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-background: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-lowest: var(--surface-lowest);
+  --color-surface-low: var(--surface-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-high: var(--surface-high);
+  --color-surface-highest: var(--surface-highest);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+  --color-inverse-surface: var(--inverse-surface);
+  --color-inverse-on-surface: var(--inverse-on-surface);
+  --color-inverse-primary: var(--inverse-primary);
+
+  --font-display: "Space Grotesk", sans-serif;
+  --font-body: "Geist", sans-serif;
+  --font-mono: "Space Mono", monospace;
+
+  --radius-sm: 6px;
+  --radius: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+
+  --shadow-card: 0 8px 24px rgba(11, 28, 48, 0.05);
+  --shadow-card-hover: 0 16px 40px rgba(11, 28, 48, 0.12);
+}
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body {
+    @apply bg-surface text-on-surface font-body antialiased;
+    transition: background-color 280ms cubic-bezier(0.2, 0, 0, 1), color 280ms cubic-bezier(0.2, 0, 0, 1);
+  }
+  .material-symbols-outlined {
+    display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+    overflow: hidden; white-space: nowrap; vertical-align: middle;
+    font-variation-settings: 'FILL' 0, 'wght' 400;
+  }
+}
+
+@utility btn {
+  @apply inline-flex items-center justify-center gap-2 px-6 py-3 rounded font-body text-[15px] font-semibold leading-5 transition-colors duration-150 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary whitespace-nowrap;
+}
+
+@layer components {
+  .container-x { @apply max-w-[1200px] mx-auto px-5 lg:px-8; }
+  .btn-primary { @apply btn bg-primary text-on-primary hover:bg-primary-container; }
+  .btn-secondary { @apply btn bg-surface-lowest text-on-surface border border-outline-variant hover:bg-surface-low; }
+  .card { @apply bg-surface-lowest border border-outline-variant/60 rounded-lg shadow-card; }
+  .eyebrow { @apply font-mono text-xs font-medium tracking-[0.2px] text-secondary uppercase; }
+  .display-md { @apply font-display font-bold text-[28px] leading-[34px] tracking-[-0.4px] lg:text-[40px] lg:leading-[48px] lg:tracking-[-0.8px] text-balance; }
+  .headline-md { @apply font-display font-semibold text-xl leading-7 tracking-[-0.2px] lg:text-2xl lg:leading-8 lg:tracking-[-0.3px]; }
+}

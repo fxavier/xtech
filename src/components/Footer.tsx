@@ -21,8 +21,8 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-8">
           <div className="md:col-span-4 flex flex-col gap-4">
             <div className="flex items-center gap-2">
-              <span className="w-9 h-9 rounded bg-primary-container text-on-primary-container flex items-center justify-center font-display font-semibold text-lg">xT</span>
-              <span className="font-display font-semibold text-xl">xTech</span>
+              <img src="/logo-icon.png" alt="" width="36" height="36" className="w-9 h-9 rounded" />
+              <span className="font-display font-semibold text-xl">XCodevia</span>
             </div>
             <p className="text-sm text-inverse-on-surface/80 max-w-xs text-pretty">Engenharia de sistemas SaaS, software sob medida, inteligência artificial e dados em produção.</p>
           </div>
@@ -55,7 +55,7 @@ export function Footer() {
         </div>
 
         <div className="pt-6 border-t border-outline/30 flex flex-wrap items-center justify-between gap-4">
-          <p className="text-sm text-inverse-on-surface/70">© {year} xTech Engenharia Digital. Todos os direitos reservados.</p>
+          <p className="text-sm text-inverse-on-surface/70">© {year} XCodevia. Todos os direitos reservados.</p>
           <span className="font-mono text-xs text-inverse-on-surface/70">Maputo • Lisboa • Remoto</span>
         </div>
       </div>

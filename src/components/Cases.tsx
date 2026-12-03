@@ -53,7 +53,7 @@ export function Cases() {
     <section id="cases" className="container-x py-12 lg:py-20 flex flex-col gap-8">
       <Reveal className="flex flex-col gap-2 max-w-xl">
         <h2 className="display-md">Cases em produção</h2>
-        <p className="text-base text-on-surface-variant text-pretty">Um ERP completo para empresas moçambicanas, desenhado, construído e operado pela xTech.</p>
+        <p className="text-base text-on-surface-variant text-pretty">Um ERP completo para empresas moçambicanas, desenhado, construído e operado pela XCodevia.</p>
       </Reveal>
 
       <Reveal className="card overflow-hidden grid grid-cols-1 lg:grid-cols-2">

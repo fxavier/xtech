@@ -35,8 +35,8 @@ export function Header() {
     <header className="sticky top-0 z-40 bg-surface-lowest/90 backdrop-blur border-b border-outline-variant/50">
       <div className="container-x h-16 lg:h-20 flex items-center justify-between gap-6">
         <a href="#topo" className="flex items-center gap-2 shrink-0 rounded-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary">
-          <span className="w-9 h-9 rounded bg-primary text-on-primary flex items-center justify-center font-display font-semibold text-lg">xT</span>
-          <span className="font-display font-semibold text-xl tracking-[-0.2px]">xTech</span>
+          <img src="/logo-icon.png" alt="" width="36" height="36" className="w-9 h-9 rounded" />
+          <span className="font-display font-semibold text-xl tracking-[-0.2px]">XCodevia</span>
         </a>
 
         <nav aria-label="Navegação principal" className="hidden md:flex items-center gap-8">

@@ -58,7 +58,7 @@ export function Hero() {
       <section className="relative z-20 -mt-14 container-x">
         <Reveal className="card p-6 lg:p-8 flex flex-col gap-6">
           <div className="flex flex-wrap items-center justify-between gap-4">
-            <h2 className="headline-md">xTech Engenharia Digital</h2>
+            <h2 className="headline-md">XCodevia</h2>
             <p className="font-mono text-xs text-primary">Fintechs • Indústria • Varejo • Saúde</p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-4">

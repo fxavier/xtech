@@ -44,7 +44,7 @@ export function Footer() {
                 type="email"
                 required
                 aria-label="Seu e-mail corporativo"
-                placeholder={done ? 'Inscrição confirmada!' : 'nome@empresa.com.br'}
+                placeholder={done ? 'Inscrição confirmada!' : 'nome@empresa.com'}
                 className="flex-1 min-w-0 bg-surface-lowest text-on-surface border border-outline-variant rounded px-3 py-2 text-sm placeholder:text-on-surface-variant focus-visible:ring-2 focus-visible:ring-primary focus-visible:outline-none"
               />
               <button type="submit" className="bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary px-4 py-2 rounded text-[13px] font-medium transition-colors duration-150">

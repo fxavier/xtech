@@ -56,7 +56,7 @@ export function Footer() {
 
         <div className="pt-6 border-t border-outline/30 flex flex-wrap items-center justify-between gap-4">
           <p className="text-sm text-inverse-on-surface/70">© {year} xTech Engenharia Digital. Todos os direitos reservados.</p>
-          <span className="font-mono text-xs text-inverse-on-surface/70">São Paulo • Lisboa • Remoto</span>
+          <span className="font-mono text-xs text-inverse-on-surface/70">Maputo • Lisboa • Remoto</span>
         </div>
       </div>
     </footer>
